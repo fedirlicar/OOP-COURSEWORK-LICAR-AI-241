@@ -1,4 +1,4 @@
-package ua.opnu.labwork2;
+package ua.opnu;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
